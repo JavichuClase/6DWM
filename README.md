@@ -1,3 +1,4 @@
 # 6DMM
 Repositorio para entornos de desarrollo del grupo 6DMM
 ----
+- Pedro Santarrufina
