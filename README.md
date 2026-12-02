@@ -1,4 +1,3 @@
 # 6DMM
-Repositorio para el grupo 6DMM
-### Creado por Pedro Santarrufina
+Repositorio para entornos de desarrollo del grupo 6DMM
 ----
